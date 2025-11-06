@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio Pessoal</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+
+    header {
+      background-color: #2c3e50;
+      color: #fff;
+      padding: 40px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    header p {
+      font-size: 1.2em;
+      color: #bdc3c7;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 20px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #2c3e50;
+    }
+
+    .sobre {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .habilidades {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .habilidade {
+      background-color: #fff;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .habilidade:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    }
+
+    .habilidade h3 {
+      color: #2980b9;
+    }
+
+    footer {
+      background-color: #2c3e50;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+    a {
+      color: #3498db;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Eduardo Santana</h1>
+    <p>Desenvolvedor Web | Criador de Soluções Digitais</p>
+  </header>
+
+  <section class="sobre">
+    <h2>Sobre Mim</h2>
+    <p>Olá! Sou um desenvolvedor apaixonado por tecnologia e inovação. 
+       Gosto de transformar ideias em experiências digitais incríveis, 
+       combinando design e funcionalidade.</p>
+  </section>
+
+  <section>
+    <h2>Minhas Habilidades</h2>
+    <div class="habilidades">
+      <div class="habilidade">
+        <h3>💻 HTML & CSS</h3>
+        <p>Criação de interfaces responsivas, estruturadas e com design moderno.</p>
+      </div>
+      <div class="habilidade">
+        <h3>⚙️ JavaScript</h3>
+        <p>Desenvolvimento de interações dinâmicas e aplicações web intuitivas.</p>
+      </div>
+      <div class="habilidade">
+        <h3>🧠 React</h3>
+        <p>Construção de componentes reutilizáveis e interfaces modernas.</p>
+      </div>
+      <div class="habilidade">
+        <h3>🎨 Design UI/UX</h3>
+        <p>Criação de layouts que priorizam a experiência e usabilidade do usuário.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Eduardo Santana — Desenvolvido com 💙</p>
+    <p><a href="https://www.linkedin.com" target="_blank">LinkedIn</a> | 
+       <a href="https://github.com" target="_blank">GitHub</a> |
+       <a href="mailto:seuemail@exemplo.com">Contato</a></p>
+  </footer>
+
+</body>
+</html>
